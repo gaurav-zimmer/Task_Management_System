@@ -1,0 +1,32 @@
+[
+    {
+        "uid": "101",
+        "tid": 1,
+        "t_title": "OP",
+        "t_description": "opop",
+        "priority": "Medium",
+        "due_date": null,
+        "completion_status": true,
+        "creation_date": "2025-12-16"
+    },
+    {
+        "uid": "101",
+        "tid": 2,
+        "t_title": "popo",
+        "t_description": "random desc",
+        "priority": "Low",
+        "due_date": null,
+        "completion_status": false,
+        "creation_date": "2025-12-16"
+    },
+    {
+        "uid": "102",
+        "tid": 3,
+        "t_title": "Make a code",
+        "t_description": "make code",
+        "priority": "High",
+        "due_date": null,
+        "completion_status": false,
+        "creation_date": "2025-12-16"
+    }
+]
